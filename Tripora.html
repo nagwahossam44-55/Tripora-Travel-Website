@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tripora — discover destinations and plan your next escape.">
+  <title>Tripora | Discover Your Next Escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement"><span>✦</span> Your next adventure is closer than you think. <a href="#destinations">Explore trips <span>→</span></a></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top"><span class="brand-mark">T</span> tripora<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#top">Home</a>
+      <a class="nav-link" href="#destinations">Destinations</a>
+      <a class="nav-link" href="#experiences">Experiences</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="favoritesShortcut" aria-label="Open favorites"><i data-lucide="heart"></i><span class="favorite-count" id="favoriteCount">0</span></button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i data-lucide="moon"></i></button>
+      <a class="btn btn-dark btn-small" href="#destinations">Explore now <i data-lucide="arrow-up-right"></i></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light-eyebrow"><span></span> THE WORLD IS WAITING</p>
+        <h1>Find your next<br><em>somewhere.</em></h1>
+        <p class="hero-copy">Curated escapes, unforgettable places, and the freedom to make every journey your own.</p>
+        <a href="#destinations" class="btn btn-light">Discover destinations <i data-lucide="arrow-down-right"></i></a>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span class="note-line"></span><span>Made for the curious</span></div>
+      <div class="floating-stamp"><span>✳</span><small>GO<br>BEYOND<br>ORDINARY</small></div>
+    </section>
+
+    <section class="search-wrap">
+      <form class="search-panel" id="searchForm">
+        <label class="search-field"><span class="field-icon"><i data-lucide="map-pin"></i></span><span><small>WHERE TO?</small><input id="searchDestination" type="text" placeholder="Explore a destination"></span></label>
+        <label class="search-field"><span class="field-icon"><i data-lucide="calendar-days"></i></span><span><small>WHEN?</small><input id="searchDate" type="date"></span></label>
+        <label class="search-field"><span class="field-icon"><i data-lucide="users"></i></span><span><small>TRAVELERS</small><select id="searchTravelers"><option value="1">1 traveler</option><option value="2" selected>2 travelers</option><option value="3">3 travelers</option><option value="4">4 travelers</option><option value="5">5+ travelers</option></select></span></label>
+        <button class="btn btn-accent search-submit" type="submit">Search trips <i data-lucide="arrow-up-right"></i></button>
+      </form>
+    </section>
+
+    <section class="section destinations-section" id="destinations">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">A WORLD OF POSSIBILITIES</p><h2>Places worth<br><em>getting lost in.</em></h2></div>
+        <p class="section-intro">From slow mornings by the sea to vibrant city nights, find a place that feels like your kind of adventure.</p>
+      </div>
+      <div class="destination-toolbar">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-filter="all">All places</button>
+          <button class="filter-tab" data-filter="beach">Beach</button>
+          <button class="filter-tab" data-filter="city">City</button>
+          <button class="filter-tab" data-filter="nature">Nature</button>
+          <button class="filter-tab" data-filter="culture">Culture</button>
+        </div>
+        <div class="sort-wrap"><i data-lucide="sliders-horizontal"></i><select id="sortSelect" aria-label="Sort destinations"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></div>
+      </div>
+      <div class="destination-grid" id="destinationGrid"></div>
+      <div class="no-results hidden" id="noResults"><i data-lucide="compass"></i><h3>No trips found</h3><p>Try another destination or category.</p><button class="btn btn-dark" id="resetFilters">Clear filters</button></div>
+    </section>
+
+    <section class="experience-section" id="experiences">
+      <div class="experience-image"></div>
+      <div class="experience-content reveal">
+        <p class="eyebrow light-eyebrow"><span></span> TRAVEL YOUR WAY</p>
+        <h2>Not just a trip.<br><em>A whole feeling.</em></h2>
+        <p>We believe the best journeys aren't measured in miles. They're measured in the moments you bring home — the unexpected turns, the local flavors, and the stories that stay with you.</p>
+        <a href="#destinations" class="text-link light-link">Find your kind of journey <i data-lucide="arrow-up-right"></i></a>
+      </div>
+      <div class="experience-number">T / 2026</div>
+    </section>
+
+    <section class="section why-section" id="about">
+      <div class="section-heading centered reveal"><p class="eyebrow">THE TRIPORA DIFFERENCE</p><h2>Good trips. <em>Great stories.</em></h2><p class="section-intro">The little details make all the difference. We make planning feel as good as going.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit-card reveal"><div class="benefit-icon"><i data-lucide="route"></i></div><h3>Thoughtful routes</h3><p>Handpicked destinations and experiences for every kind of traveler.</p></article>
+        <article class="benefit-card reveal"><div class="benefit-icon"><i data-lucide="wallet"></i></div><h3>Clear pricing</h3><p>Know what you're booking with simple, upfront trip prices.</p></article>
+        <article class="benefit-card reveal"><div class="benefit-icon"><i data-lucide="heart-handshake"></i></div><h3>Made with care</h3><p>Travel inspiration designed around memorable moments, not checklists.</p></article>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div><p class="eyebrow light-eyebrow"><span></span> A LITTLE INSPIRATION</p><h2>Good things are<br><em>out there.</em></h2><p>Get occasional travel inspiration and fresh destination ideas.</p></div>
+      <form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail">Your email address</label><div><input type="email" id="newsletterEmail" placeholder="you@example.com" required><button type="submit" aria-label="Subscribe"><i data-lucide="arrow-up-right"></i></button></div><small id="newsletterMessage">No spam. Just places worth dreaming about.</small></form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">T</span> tripora<span class="brand-dot">.</span></a><p>Collect moments, not just miles.</p><div class="footer-bottom"><span>© 2026 Tripora. Student project demo.</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <div class="booking-modal">
+      <button class="modal-close" id="closeBooking" aria-label="Close booking"><i data-lucide="x"></i></button>
+      <div class="booking-photo" id="bookingPhoto"></div>
+      <div class="booking-body">
+        <p class="eyebrow">YOUR NEXT ADVENTURE</p><h2 id="bookingTitle">Book your trip</h2><p id="bookingDescription" class="booking-description"></p>
+        <form id="bookingForm">
+          <input type="hidden" id="bookingDestinationId">
+          <div class="form-row"><label>Your name<input id="bookingName" type="text" placeholder="Full name" required></label><label>Email address<input id="bookingEmail" type="email" placeholder="you@example.com" required></label></div>
+          <div class="form-row"><label>Travel date<input id="bookingDate" type="date" required></label><label>Travelers<select id="bookingPeople"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+          <div class="booking-total"><span>Estimated total</span><strong id="bookingTotal">$0</strong></div>
+          <button class="btn btn-accent booking-submit" type="submit">Confirm demo booking <i data-lucide="arrow-up-right"></i></button>
+          <small class="demo-note">Demo only — no payment will be collected.</small>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+</html>
